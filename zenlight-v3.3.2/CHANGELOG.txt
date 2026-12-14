@@ -1,0 +1,5 @@
+V3.3 — 基於 V3.2。新增五題入館面試（每題一分、隨機選項、同分雙推薦、上一題、退出、重新測驗），6.5秒提示、常駐入口、連點彩蛋。單擊等待850毫秒以區別快速連點；10秒重置，攻擊期間鎖定。五題文字依找回的主題重建，非逐字復原。其餘素材與 bach-quiz.html 保留。
+
+V3.3.1：入館面試由獨立按鈕開啟；貓咪連點不再開啟視窗，第四次觸發揮掌。
+
+V3.3.2: use actual raised-paw frames from original catattack.mp4; 2.1s attack. Other features unchanged.
