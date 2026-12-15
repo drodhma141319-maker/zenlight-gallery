@@ -1,0 +1,64 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>巴哈花精館｜希心之光</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;width:min(1110px,91%);background:#faf6ed;color:#303f33;font:17px/1.8 "Songti TC","Noto Serif TC",serif}nav,header,section,footer{margin:0 0 36px}nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}nav,footer{padding:19px 0;border-bottom:1px solid #cbbda5;font-size:15px}a{color:inherit;text-underline-offset:5px}nav a{text-decoration:none}header{background:#213f35;color:#fff9e9;display:grid;grid-template-columns:1.45fr 1fr;overflow:hidden;border-radius:5px}article{padding:clamp(25px,5vw,72px);align-self:center}img{width:100%;height:100%;object-fit:cover;min-height:0;position:absolute;inset:0}figure{margin:0;position:relative}small{color:#876335;letter-spacing:2px;font-size:14px}header small{color:#e6c68d}h1,h2,h3{line-height:1.4;margin:12px 0;font-weight:500}h1{font-size:clamp(34px,5vw,64px);letter-spacing:.07em}h2{font-size:clamp(24px,3vw,34px)}button,input,.go{font:inherit;color:inherit;border:1px solid #bbaf96;border-radius:4px;padding:10px 18px;background:transparent;max-width:100%}button,.go{cursor:pointer}button:hover,button[aria-pressed=true],.go{background:#25493c;color:white}.go{display:inline-block;text-decoration:none}header .go{background:#f1dfb9;color:#283f33;margin-top:12px}section{padding:24px 0;border-top:1px solid #cbbda5;scroll-margin-top:8px}#choices,#grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}button{text-align:left}#choices button{padding:20px}#result,dialog{background:#efe9db;padding:clamp(20px,4vw,44px);margin-top:16px}dialog{margin:auto;width:min(540px,93%);border:1px solid #aa9678;color:inherit}dialog::backdrop{background:#142c25ad}#grid button{background:#fffcf5}#grid button:hover{background:#ede6d6;color:#223e34}em{display:block;color:#826537;font-size:15px}footer{font-size:14px}#study{background:#e6ebdf;padding:28px}p{max-width:43em}summary{cursor:pointer;padding:10px 0}details{border-bottom:1px solid #ddd1be}
+@media(max-width:690px){header{display:flex;flex-direction:column-reverse}figure{height:205px}img{object-position:50% 30%}nav{margin-bottom:16px;font-size:14px}#choices,#grid{grid-template-columns:1fr}#choices button{padding:13px}#grid{gap:7px}#grid button{font-size:16px}header p{margin:8px 0}input{width:100%}}
+</style>
+<nav><a href="index.html">← 希心之光・美術館</a><div><a href="#flowers">花精圖鑑</a>　<a href="bach-quiz.html">貓教授考場 ↗</a></div></nav>
+<header><article><small>常設展覽　／　BACH FLOWER REMEDIES</small><h1>巴哈花精館</h1><p>「明明想說不，怎麼一開口又變成好？」</p><p>跟巴哈醫師和一隻貓，從一句熟悉的心裡話，認識一朵花。</p><a class="go" href="#story">走進今天的故事　↓</a></article><figure><img src="assets-v3/bach.jpg" alt="巴哈醫師坐在窗邊的木桌前，手裡拿著一枝花"></figure></header>
+<main><section id="story"><small>01　巴哈醫師與一隻貓　／　創作對話</small><h2>「好啊」打完了，手指停在送出鍵上。</h2>
+<p>貓：「她朋友問她，星期六能不能再幫忙顧一次店。」<br>巴哈醫師：「她星期六有安排嗎？」<br>貓：「有啊。她說要在家跟我一起，什麼都不做。」</p>
+<p>巴哈醫師：「那她在猶豫什麼呢？」<br>貓：「我只知道，現在有一位的行程快被取消了。」</p>
+<h3>換成妳，心裡最接近哪一句？</h3><div id="choices"></div><div id="result" hidden tabindex="-1"></div></section>
+<section id="flowers"><small>02　館藏索引</small><div class="row"><h2>38 種花精，38 句心裡話</h2><input type="search" aria-label="搜尋花精或心情" placeholder="找花名、英文或心情"></div>
+<p>英國醫師愛德華・巴哈以不同的情緒狀態整理出這套花精系統。這裡用日常對白帶妳認識傳統花精描述，點一朵花，就能讀到一個觀察自己的問題。</p><div id="grid"></div><button id="more">展開全部 38 種花精 ↓</button></section>
+<section id="study" class="row"><div><small>03　巴哈花精研究所</small><h2>貓教授不保證妳能畢業</h2>「可以翻書。翻到我的罐罐記得打開。」</div><a class="go" href="bach-quiz.html">進考場試一題 →</a></section>
+<section><small>04　延伸學習</small><h2>想再多認識一點？</h2><details><summary>我想學會分辨相似的心情</summary><p>試著把今天的故事改一個條件。假如朋友已經找到人代班，妳還會覺得對不起她嗎？帶著答案，對照圖鑑裡的矢車菊和松樹。</p><button onclick="show(0)">矢車菊</button> <button onclick="show(1)">松樹</button></details><details><summary>我想跟著《巴哈花精全景指南》自學</summary><p>電子書製作中。等書的這段時間，可以每天挑一句心裡話，寫下今天在哪個場合聽見自己這麼說，隔天再回來看看，心情有沒有改變。</p></details></section></main>
+<footer>本館提供情緒覺察練習，無診斷或處方用途，不能取代專業醫療。<a href="#">回到館口 ↑</a></footer>
+<dialog><div id="card"></div><form method="dialog"><button>回到圖鑑</button></form></dialog>
+<script>
+const flowers=`矢車菊|Centaury|明明不想，還是說了好。|如果不必討好誰，妳會怎麼回答？
+松樹|Pine|就算沒做錯，我還是很內疚。|這件事裡，哪些責任真的屬於妳？
+線球草|Scleranthus|去、不去，兩邊輪流贏。|兩個選擇各自滿足了什麼需要？
+水蕨|Cerato|我選好了，還是想再問三個人。|問別人以前，妳自己的答案是什麼？
+白栗花|White Chestnut|那段對話又在腦中重播了。|哪一句話，妳已經在心裡回答好多遍？
+胡桃|Walnut|新生活剛開始，旁人一說我又動搖。|在這段轉變裡，哪個決定值得妳守住？
+龍芽草|Agrimony|我笑著說沒事，心裡卻很難受。|笑完以後，妳希望誰能聽妳多說一句？
+白楊|Aspen|說不上為什麼，就是有點害怕。|那股不安來時，妳最先留意到什麼？
+山毛櫸|Beech|他怎麼連這個都做不好？|妳最難容忍的是哪一個細節？
+櫻桃李|Cherry Plum|我怕自己下一秒就會失控。|什麼時候妳會想先離開現場喘口氣？
+栗樹芽苞|Chestnut Bud|怎麼又在同一個地方跌倒？|這一回，妳比上次早看見了什麼？
+菊苣|Chicory|我為他做這麼多，他怎麼都沒來？|妳盼望的回應，可以直接說出口嗎？
+鐵線蓮|Clematis|人在開會，心已經搬去海邊。|想像中的生活，今天能實現哪一小部分？
+野生酸蘋果|Crab Apple|只看得見自己身上那一點瑕疵。|把目光移遠一些，妳還看見什麼？
+榆樹|Elm|平常都做得來，今天卻覺得扛不起。|最近多了哪一份責任？
+龍膽|Gentian|一次碰壁，我就有些灰心了。|哪件具體的挫折讓妳開始懷疑？
+荊豆|Gorse|再試也沒用，我早就不抱希望了。|此刻妳希望旁人怎麼陪妳？
+石楠|Heather|輪到別人說話，我還急著說自己的事。|妳最希望有人聽懂哪一段？
+冬青|Holly|看到她被稱讚，我心裡酸得很。|嫉妒底下，妳也渴望得到什麼？
+忍冬|Honeysuckle|要是還能回到那時候就好了。|那段日子裡，妳最想念什麼？
+角樹|Hornbeam|光想到要開始就累了。|真正動手以後，這份疲倦有變化嗎？
+鳳仙花|Impatiens|等他弄好，我自己都做完了。|別人慢下來時，妳在急什麼？
+落葉松|Larch|我一定不行，還是別報名了。|如果允許自己是新手，妳想試什麼？
+溝酸漿|Mimulus|我怕明天上台時會忘詞。|妳能說出最害怕的具體場景嗎？
+橡樹|Oak|累歸累，我怎麼可以停？|什麼條件下，妳才准自己休息？
+橄欖|Olive|忙了這麼久，真的一點力氣都沒了。|今天有哪件事可以交給別人？
+芥末|Mustard|沒發生什麼，心情卻突然暗下來。|這股說不出原因的低落，來去有什麼變化？
+紅栗|Red Chestnut|她還沒到家，我就擔心她出事。|現在妳確定知道的事有哪些？
+岩玫瑰|Rock Rose|那一瞬間，我嚇得整個人僵住。|回到安全的地方後，妳希望誰陪著妳？
+岩泉水|Rock Water|就算放假，我也不能破自己的規矩。|妳對自己訂下的哪條規矩最嚴格？
+聖星百合|Star of Bethlehem|事情過去了，我好像還留在那一天。|妳願意接受什麼樣的安慰？
+甜栗花|Sweet Chestnut|我已經撐到極限，看不見出路。|現在有誰能陪妳一起面對這一刻？
+馬鞭草|Vervain|這麼好的事，我一定要說服大家！|當別人興趣不大，妳能停在哪一句？
+葡萄|Vine|照我的方法做就對了。|如果讓對方決定，妳最不放心什麼？
+水菫|Water Violet|我習慣自己來，很少讓人靠近。|妳喜歡的相處距離有多遠？
+野生燕麥|Wild Oat|能做的事很多，卻不知道該往哪裡走。|哪種工作讓妳做完還想繼續學？
+野玫瑰|Wild Rose|隨便吧，反正日子就這樣。|上一次妳主動想做什麼，是什麼時候？
+楊柳|Willow|為什麼倒楣的總是我？|哪件事讓妳感到委屈、不公平？`.split('\n').map(x=>x.split('|'))
+const $=s=>document.querySelector(s),r=$('#result'),d=$('dialog'),input=$('input'),more=$('#more')
+function card(i){let [n,e,t,q]=flowers[i];return '<small>今天認識一朵花</small><h2>'+n+' · '+e+'</h2><p>「'+t+'」</p><b>問自己一句</b><br>'+q}
+function show(i){$('#card').innerHTML=card(i)+'<p></p>';d.showModal()}
+;[['我想休息，可是說不出口。','心裡已經選了休息，一聽見別人有需要，自己的安排就自動往後挪。','先不答應，試著回「我看一下自己的安排，晚點回妳。」','我可以作證。星期六已經有約。'],['她得自己顧一整天，都是我害的。','即使已經說了不，還是把朋友缺人手的責任算到自己頭上。','把「她很辛苦」和「是我害的」分開寫。妳能確定的是哪一句？','我睡了十六個小時，剩下八個小時也沒拿來自責。'],['想去店裡聊聊天，也想留在家。','即使朋友完全不介意，兩個選項還是輪流占上風。這是線球草談的搖擺。','各寫下一個最吸引妳的理由，再問自己「這個星期六，我更需要哪一個？」','選好了記得通知我。我先睡。']].forEach(([a,b,c,t],i)=>{let x=document.createElement('button');x.textContent=a;x.setAttribute('aria-pressed',false);x.onclick=()=>{document.querySelectorAll('#choices button').forEach(y=>y.setAttribute('aria-pressed',x===y));r.hidden=false;r.innerHTML=card(i)+'<p>'+b+'</p><b>今天的小練習</b><p>'+c+'</p><p>貓：「'+t+'」</p><a href="#story">換一句心裡話</a>　<a href="#flowers">逛逛圖鑑 ↓</a>';r.focus();r.scrollIntoView({block:'nearest'})};$('#choices').append(x)})
+let all=false
+function render(){let grid=$('#grid'),q=input.value.trim().toLowerCase().replaceAll('堇','菫');grid.replaceChildren();flowers.forEach(([n,e,t,u],i)=>{if(q?![n,e,t,u].join(' ').toLowerCase().includes(q):!all&&i>=6)return;let x=document.createElement('button');x.innerHTML='<b>'+n+'</b><em>'+e+'</em>'+t;x.onclick=()=>show(i);grid.append(x)});if(!grid.childElementCount)grid.textContent='沒有找到，試試「害怕」或「栗」。';more.hidden=!!q;more.textContent=all?'收起圖鑑 ↑':'展開全部 38 種花精 ↓';more.style.marginTop='16px'}
+more.onclick=()=>{all=!all;render();if(!all)$('#flowers').scrollIntoView()};input.oninput=render;render()
+</script></html>
