@@ -1,0 +1,8 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zenlight-gallery",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./zenlight-v3.3.2"
+  }
+}
